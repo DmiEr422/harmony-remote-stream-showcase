@@ -1,0 +1,33 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title">
+<title id="title">HRS · Windows 双屏与鸿蒙平板扩展示意</title>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#081533"/><stop offset=".64" stop-color="#123c8a"/><stop offset="1" stop-color="#126379"/></linearGradient>
+  <linearGradient id="sea" x2=".8" y2="1"><stop stop-color="#65f5dc"/><stop offset="1" stop-color="#3472ff"/></linearGradient>
+  <g id="monitor">
+    <path d="M115 138v32m-33 0h66" stroke="#a4bde8" stroke-width="9" stroke-linecap="round"/>
+    <rect width="230" height="142" rx="10" fill="#0b1633" stroke="#a4bde8" stroke-width="2"/>
+    <rect x="7" y="7" width="216" height="128" rx="5" fill="#2758ce"/>
+    <path d="M7 98Q69 22 132 79T223 68V135H7Z" fill="#4983ff"/>
+    <path d="M7 116Q49 86 104 108T223 86V135H7Z" fill="#7fc5ff"/>
+  </g>
+</defs>
+<rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="white">
+  <text x="69" y="91" font-size="19" font-weight="600" letter-spacing="4" fill="#74f5e1">REMOTE STREAM</text>
+  <text x="60" y="208" font-size="137" font-weight="800" letter-spacing="-6">HRS</text>
+  <text x="69" y="262" font-size="24" fill="#c6dcff">Windows  +  HarmonyOS</text>
+</g>
+<use xlink:href="#monitor" x="451" y="68"/><use xlink:href="#monitor" x="691" y="68"/>
+<rect x="484" y="91" width="164" height="96" rx="6" fill="#102451"/>
+<g fill="none" stroke-linecap="round" stroke-width="5">
+  <path d="M499 108h37m-24 17h69m-69 17h26m-39 17h57" stroke="#72f6e0"/>
+  <path d="M549 108h34m12 17h29m-72 17h45" stroke="#88aafa"/>
+  <path d="M793 244v12q0 15 15 15h125" stroke="#67ffe2"/>
+</g>
+<rect x="885" y="125" width="260" height="178" rx="17" fill="#06152c" stroke="#69ffdf" stroke-width="3"/>
+<rect x="895" y="134" width="240" height="160" rx="9" fill="url(#sea)"/>
+<rect x="931" y="150" width="168" height="128" rx="6" fill="#f5faff"/>
+<path d="M948 170h65" stroke="#15439e" stroke-width="8"/>
+<path d="M948 189h132m-132 12h108m-108 54h123" stroke="#abc6ee" stroke-width="5"/>
+<path d="M948 241l32-21 34 14 22-16 22 8 23-15" stroke="#108579" stroke-width="4" fill="none"/>
+</svg>
